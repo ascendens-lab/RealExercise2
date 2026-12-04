@@ -1,1 +1,18 @@
-select database();
+-- 1.
+create table country (
+                         country_id int primary key auto_increment,
+                         country varchar(255) ,
+                         continent varchar(255),
+                         langugade_code varchar(2),
+                         currency_code varchar(3),
+                         national_day datetime );
+
+create table city(
+                     city_name varchar(255),
+                     inhabitants int,
+                     city_id int primary key key auto_increment,
+                     country_id int,
+                     constraint fk_country
+                         foreign key (country_id)
+                             references country(country_id)
+);
