@@ -20,3 +20,4 @@ create table city(
 -- 3.
  insert into city (city_name, inhabitants, country_id)
  values  ('Oslo',1100000, 1)
+
